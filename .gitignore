@@ -1,0 +1,9 @@
+# Claude Code internals
+.claude/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+*.swp
